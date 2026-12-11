@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&family=Noto+Sans+Khmer:wght@300;400;500;600;700;800;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap');
+
+:root {
+  --bg-blush: #FFFFFF;
+  --text-primary: #0f172a;
+  --text-muted: #64748b;
+  --accent-pink: #F4C2C2;
+  --border: #f1f5f9;
+  --radius: 20px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 18px;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 14.5px;
+  }
+}
+
+body {
+  background-color: var(--bg-blush);
+  color: var(--text-primary);
+  font-family: 'Poppins', 'Noto Sans Khmer', 'Kdam Thmor Pro', sans-serif;
+  font-size: 1rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+  line-height: 1.6;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.serif {
+  font-family: 'Poppins', 'Noto Sans Khmer', 'Kdam Thmor Pro', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.suggestion-item {
+  transition: all 0.2s ease;
+  border-radius: 8px;
+  padding: 10px !important;
+}
+
+.suggestion-item:hover {
+  background-color: #f9f9f9;
+  padding-left: 15px !important;
+}
+
+.suggestion-description {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  font-size: 0.75rem;
+  color: #777;
+  line-height: 1.4;
+  transition: all 0.3s ease;
+  margin-top: 0;
+}
+
+.suggestion-item:hover .suggestion-description {
+  max-height: 50px;
+  opacity: 1;
+  margin-top: 8px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: pageFade 0.7s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
