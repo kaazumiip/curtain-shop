@@ -26,7 +26,7 @@ const ProductSchema = new mongoose.Schema({
   category: { 
     type: String, 
     required: [true, 'Please select a category'],
-    enum: ['Curtain', 'Ready-Made Curtain', 'Sheer Curtain', 'Bed Sheet', 'Pillow Case', 'Towel', 'Accessories', 'Valance', 'Fabric', 'Other']
+    enum: ['Curtain', 'Ready-Made Curtain', 'Sheer Curtain', 'Bed Sheet', 'Pillow Case', 'Towel', 'Floor Mat', 'Accessories', 'Valance', 'Fabric', 'Other']
   },
   subCategory: {
     type: String,

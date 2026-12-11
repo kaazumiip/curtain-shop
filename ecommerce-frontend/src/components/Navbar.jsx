@@ -16,7 +16,7 @@ const Navbar = ({ products, cartCount, favoriteCount, searchQuery, setSearchQuer
   const navigate = useNavigate();
   const location = useLocation();
 
-  const categories = ['All', 'Curtain', 'Valance', 'Fabric', 'Bed Sheet', 'Pillow Case', 'Towel', 'Accessories', 'Other'];
+  const categories = ['All', 'Curtain', 'Valance', 'Fabric', 'Bed Sheet', 'Pillow Case', 'Towel', 'Floor Mat', 'Accessories', 'Other'];
 
   const selectCategory = (category) => {
     setIsMenuOpen(false);

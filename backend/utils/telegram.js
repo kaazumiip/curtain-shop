@@ -115,7 +115,7 @@ const formatOrderMessage = (order) => {
   const itemsList = items.map((item, index) => {
     const itemPrice = item.totalPrice || item.price || item.basePrice || 0;
     const rawCategory = item.category || 'Curtain';
-    const category = rawCategory === 'Valance' ? 'ដក់ (Valance)' : (rawCategory === 'Curtain' ? 'វាំងនន (Curtain)' : (rawCategory === 'Towel' ? 'កន្សែង (Towel)' : (rawCategory === 'Other' ? 'ផ្សេងៗ (Other)' : rawCategory)));
+    const category = rawCategory === 'Valance' ? 'ដក់ (Valance)' : (rawCategory === 'Curtain' ? 'វាំងនន (Curtain)' : (rawCategory === 'Towel' ? 'កន្សែង (Towel)' : (rawCategory === 'Floor Mat' ? 'កម្រាលជើង (Floor Mat)' : (rawCategory === 'Other' ? 'ផ្សេងៗ (Other)' : rawCategory))));
     
     // Build clear line-by-line product specification
     let specs = [];

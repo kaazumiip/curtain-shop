@@ -19,6 +19,7 @@ const Home = ({ products, onAddToCart, favorites, onToggleFavorite }) => {
     { id: 'Bed Sheet', name: 'កម្រាលពូក' },
     { id: 'Pillow Case', name: 'ស្រោមខ្នើយ' },
     { id: 'Towel', name: 'កន្សែង' },
+    { id: 'Floor Mat', name: 'កម្រាលជើង' },
     { id: 'Accessories', name: 'គ្រឿងបន្លាស់' },
     { id: 'Other', name: 'ផ្សេងៗ' }
   ];

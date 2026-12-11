@@ -662,6 +662,7 @@ const ProductModal = ({ product, isOpen, onClose, onSave }) => {
                         <option value="Bed Sheet">{t('bed_sheet')}</option>
                         <option value="Pillow Case">{t('pillow_case')}</option>
                         <option value="Towel">{t('towel')}</option>
+                        <option value="Floor Mat">{t('floor_mat')}</option>
                         <option value="Accessories">{t('accessories')}</option>
                         <option value="Other">{t('other')}</option>
                       </select>
@@ -1254,8 +1255,8 @@ const ProductModal = ({ product, isOpen, onClose, onSave }) => {
                     </div>
                   </div>
 
-                  {/* Row 2: Bed Sheet / Pillow Case / Towel / Ready-Made Curtain Sizes */}
-                  {(formData.category === 'Bed Sheet' || formData.category === 'Pillow Case' || formData.category === 'Towel' || formData.category === 'Ready-Made Curtain') && (
+                  {/* Row 2: Bed Sheet / Pillow Case / Towel / Floor Mat / Ready-Made Curtain Sizes */}
+                  {(formData.category === 'Bed Sheet' || formData.category === 'Pillow Case' || formData.category === 'Towel' || formData.category === 'Floor Mat' || formData.category === 'Ready-Made Curtain') && (
                     <div style={styles.formRow} className="wizard-form-row">
                       <div style={styles.rowLabelCol}>
                         <div style={styles.rowTitle}>{t('size_options_title')}</div>
@@ -1305,8 +1306,8 @@ const ProductModal = ({ product, isOpen, onClose, onSave }) => {
                     </div>
                   )}
 
-                  {/* Bed Sheet / Towel Fixed Size (Width x Height) */}
-                  {(formData.category === 'Bed Sheet' || formData.category === 'Towel') && (() => {
+                  {/* Bed Sheet / Towel / Floor Mat Fixed Size (Width x Height) */}
+                  {(formData.category === 'Bed Sheet' || formData.category === 'Towel' || formData.category === 'Floor Mat') && (() => {
                     const parts = String(formData.fixedDimensions || '').split(/\s*[x×]\s*/i);
                     const wVal = parts[0] !== undefined ? parts[0] : '';
                     const hVal = parts[1] !== undefined ? parts[1] : '';

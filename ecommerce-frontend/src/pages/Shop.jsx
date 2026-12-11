@@ -27,6 +27,7 @@ const Shop = ({ products, onAddToCart, favorites, onToggleFavorite }) => {
     'Bed Sheet',
     'Pillow Case',
     'Towel',
+    'Floor Mat',
     'Accessories',
     'Other'
   ];
