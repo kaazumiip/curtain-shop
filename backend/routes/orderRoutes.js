@@ -216,7 +216,7 @@ router.post('/', async (req, res) => {
         calculatedItemTotal = verifiedUnitPrice * qty;
       }
 
-      const prodImg = (prodData?.images && prodData.images.length > 0 ? prodData.images[0].url : '') || prodData?.imageUrl || item.imageUrl || (item.images && item.images[0]?.url) || '';
+      const prodImg = item.imageUrl || prodData?.galleryImages?.[0] || prodData?.imageUrl || (prodData?.images && prodData.images.length > 0 ? prodData.images[0].url : '') || (item.images && item.images[0]?.url) || '';
 
       calculatedSubtotal += calculatedItemTotal;
       verifiedItems.push({

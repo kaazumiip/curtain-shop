@@ -133,8 +133,14 @@ const formatOrderMessage = (order) => {
     }
 
     if (item.selectedColorName || item.selectedColor?.name) {
-      const color = item.selectedColorName || item.selectedColor?.name;
-      specs.push(`▫️ <b>Color / Shade:</b> <b>${color}</b>`);
+      const color = String(item.selectedColorName || item.selectedColor?.name || '').trim();
+      const hasColorPhoto = /^ម៉ូដទី\s*\d+$/.test(color) || (
+        Array.isArray(item.images) && item.images.some(
+          (im) => (im.color || '').trim().toLowerCase() === color.toLowerCase() && im.url
+        )
+      );
+      const noPhotoNote = hasColorPhoto ? '' : ' <i>(ពណ៌គ្មានរូបភាព / No color photo)</i>';
+      specs.push(`▫️ <b>Color / Shade:</b> <b>${color}</b>${noPhotoNote}`);
     }
 
     if (item.category === 'Curtain' && item.poleColor) {
