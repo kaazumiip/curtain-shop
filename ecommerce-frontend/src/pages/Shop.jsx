@@ -28,6 +28,7 @@ const Shop = ({ products, onAddToCart, favorites, onToggleFavorite }) => {
     'Pillow Case',
     'Towel',
     'Floor Mat',
+    'Mosquito Net',
     'Accessories',
     'Other'
   ];

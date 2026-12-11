@@ -342,6 +342,7 @@ function App() {
                 <Link to="/shop?category=Pillow%20Case">ស្រោមខ្នើយ</Link>
                 <Link to="/shop?category=Towel">កន្សែង</Link>
                 <Link to="/shop?category=Floor%20Mat">កម្រាលជើង</Link>
+                <Link to="/shop?category=Mosquito%20Net">មុង</Link>
                 <Link to="/shop?category=Accessories">គ្រឿងបន្លាស់</Link>
                 <Link to="/shop?category=Other">ផ្សេងៗ</Link>
               </div>
