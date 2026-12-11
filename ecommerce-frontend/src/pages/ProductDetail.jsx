@@ -969,6 +969,41 @@ const ProductDetail = ({ products = [], onAddToCart, favorites, onToggleFavorite
           )}
 
           {/* Standalone Quantity Selector for non-Curtain products */}
+          {/* Fixed Size & Price Badge (when product has fixedDimensions and no sizeOptions dropdown) */}
+          {(!product.customOptions?.sizeOptions || product.customOptions.sizeOptions.length === 0) && product.fixedDimensions && (
+            <div style={{ marginBottom: '26px', maxWidth: '400px' }}>
+              <label style={{ fontSize: '0.85rem', fontWeight: '800', display: 'block', marginBottom: '10px', color: '#0f172a' }}>
+                ទំហំផលិតផល (Size)
+              </label>
+              <div style={{
+                width: '100%',
+                padding: '13px 16px',
+                borderRadius: '14px',
+                border: '1.5px solid #cbd5e1',
+                backgroundColor: '#f8fafc',
+                color: '#0f172a',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '12px'
+              }}>
+                <span style={{ fontSize: '0.95rem', fontWeight: '800', color: '#0f172a' }}>
+                  {product.fixedDimensions}
+                </span>
+                <span style={{
+                  padding: '4px 10px',
+                  borderRadius: '999px',
+                  backgroundColor: '#dcfce7',
+                  color: '#15803d',
+                  fontSize: '0.86rem',
+                  fontWeight: '800'
+                }}>
+                  ${Number(product.price || 0).toFixed(2)}
+                </span>
+              </div>
+            </div>
+          )}
+
           {/* Custom Styled Size & Price Dropdown (Ready-Made Curtain, Bed Sheet, Pillow Case, etc.) */}
           {product.customOptions?.sizeOptions?.length > 0 && (() => {
             const currentSize = selectedSize || product.customOptions.sizeOptions[0];
